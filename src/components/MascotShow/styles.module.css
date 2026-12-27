@@ -1,0 +1,95 @@
+/* Drei Szenen zu je 5 Sekunden, in Endlosschleife */
+.stage {
+  position: relative;
+  width: min(100%, 420px);
+  height: 340px;
+  margin: 2rem auto 0;
+  overflow: hidden;
+  border-radius: 1rem;
+  background: #fff;
+  color: #1c1e21;
+}
+
+.scene {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  animation: scene 15s infinite both;
+}
+
+.bubble {
+  position: relative;
+  margin: 0 1rem 0.75rem;
+  padding: 0.5rem 1rem;
+  border: 2px solid #2e8555;
+  border-radius: 1rem;
+  font-weight: 600;
+  animation: pop 15s infinite both;
+}
+
+.bubble::after {
+  content: '';
+  position: absolute;
+  left: calc(50% - 6px);
+  bottom: -7px;
+  width: 12px;
+  height: 12px;
+  background: #fff;
+  border: solid #2e8555;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.mascot {
+  width: 220px;
+  height: 220px;
+  transform-origin: bottom center;
+  animation: hop 15s infinite both;
+}
+
+.toggle {
+  position: absolute;
+  right: 0.5rem;
+  bottom: 0.5rem;
+  border: 0;
+  background: transparent;
+  color: #606770;
+  cursor: pointer;
+}
+
+.paused * {
+  animation-play-state: paused !important;
+}
+
+@keyframes scene {
+  0% { opacity: 0; }
+  3%, 30% { opacity: 1; }
+  33.3%, 100% { opacity: 0; }
+}
+
+@keyframes hop {
+  0% { transform: translateY(60px) scale(0.8); }
+  4% { transform: translateY(-18px) scale(1.04); }
+  6% { transform: translateY(0) scale(1.06, 0.94); }
+  8% { transform: translateY(0) scale(1); }
+  14% { transform: rotate(-4deg); }
+  18% { transform: rotate(4deg); }
+  22%, 100% { transform: none; }
+}
+
+@keyframes pop {
+  0%, 6% { transform: scale(0); }
+  9% { transform: scale(1.1); }
+  11%, 100% { transform: scale(1); }
+}
+
+/* Ohne Bewegung: nur die erste Szene zeigen */
+@media (prefers-reduced-motion: reduce) {
+  .scene, .bubble, .mascot { animation: none; }
+  .scene:first-child { opacity: 1; }
+  .toggle { display: none; }
+}

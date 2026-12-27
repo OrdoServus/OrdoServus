@@ -1,0 +1,28 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "build",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" }
+      ]
+    }
+  ],
+  "redirects": [
+    { "source": "/wiki", "destination": "/" },
+    { "source": "/wiki/:path*", "destination": "/:path*" },
+    { "source": "/info", "destination": "/" },
+    { "source": "/info/downloads", "destination": "/downloads" },
+    { "source": "/info/kontakt", "destination": "/kontakt" },
+    { "source": "/info/legal/impressum", "destination": "/impressum" },
+    { "source": "/info/legal/datenschutz", "destination": "/datenschutz" },
+    { "source": "/info/whats-new", "destination": "https://github.com/OrdoServus/OrdoServus/releases" },
+    { "source": "/(login|dashboard|notizen|kalender|profile)", "destination": "/" }
+  ]
+}
