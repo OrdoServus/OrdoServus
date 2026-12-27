@@ -26,10 +26,6 @@ Wenn du Links zu GitHub öffnest, erhält GitHub deine IP-Adresse. Mehr dazu in 
 
 Wenn du uns schreibst, verwenden wir deine Angaben nur, um deine Anfrage zu beantworten.
 
-## 6. Frühere Benutzerkonten
-
-Die Webseite bot früher Benutzerkonten mit Notizbuch und Kalender an. Diese Funktionen wurden entfernt. Die dabei gespeicherten Konto- und Inhaltsdaten liegen weiterhin bei Google Firebase. Wenn du eine Kopie oder die Löschung deiner Daten möchtest, schreib an [ordo.servus@gmx.ch](mailto:ordo.servus@gmx.ch). Mehr dazu in den [Datenschutzinformationen von Firebase](https://firebase.google.com/support/privacy).
-
-## 7. Deine Rechte
+## 6. Deine Rechte
 
 Du kannst Auskunft über deine Daten sowie deren Berichtigung oder Löschung verlangen und dich bei einer Datenschutz-Aufsichtsbehörde beschweren. Schreib uns dazu an die oben genannte Adresse.

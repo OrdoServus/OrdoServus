@@ -48,7 +48,7 @@ Bevor du einen PR erstellst:
    - warum es geändert wurde
    - wie es getestet wurde
 7. Bitte haltet eure Pull Requests kurz und prägnant und erstellt gegebenenfalls mehrere Pull Requests, um den Review-Prozess zu beschleunigen.
-8. Erstelle deine PR immer in den Branch dev.
+8. Erstelle deine PR immer in den Branch main.
 
 ---
 
