@@ -96,7 +96,7 @@ const ProfileMenu: React.FC = () => {
               <Info size={15} /> Über OrdoServus
             </Link>
             <a
-              href="https://ordoservus-wiki.vercel.app"
+              href="/wiki"
               target="_blank"
               rel="noopener noreferrer"
               style={styles.item}

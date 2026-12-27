@@ -4,11 +4,20 @@ const withPWA = require('next-pwa')({
   disable: process.env.NODE_ENV === 'development',
   register: true,
   skipWaiting: true,
+  // Das Wiki nicht in den Offline-Cache der App aufnehmen
+  publicExcludes: ['!wiki/**/*'],
 });
 
 const nextConfig = {
   reactStrictMode: true,
   turbopack: {},
+  // Das gebaute Wiki liegt als statische Dateien in public/wiki
+  async rewrites() {
+    return [
+      { source: '/wiki', destination: '/wiki/index.html' },
+      { source: '/wiki/:path*', destination: '/wiki/:path*.html' },
+    ];
+  },
   async headers() {
     return [
       {
