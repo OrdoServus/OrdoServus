@@ -34,7 +34,7 @@ export default function InfoPage() {
         <Link href="/info/downloads" style={cardLinkStyle}>
           <div style={cardStyle}><h3>Downloads</h3><p>Herunterladbare Software für Desktop und Mobil.</p></div>
         </Link>
-        <a href="https://ordoservus-wiki.vercel.app" target="_blank" rel="noopener noreferrer" style={cardLinkStyle}>
+        <a href="/wiki" target="_blank" rel="noopener noreferrer" style={cardLinkStyle}>
           <div style={cardStyle}><h3>Hilfe</h3><p>Anleitungen und FAQs.</p></div>
         </a>
         <Link href="/info/kontakt" style={cardLinkStyle}>

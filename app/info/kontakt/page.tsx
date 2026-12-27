@@ -37,7 +37,7 @@ export default function KontaktPage() {
             style={{ ...sharedStyles.buttonDark, display: 'inline-block' }}>
             GitHub Issues
           </a>
-          <a href="https://ordoservus-wiki.vercel.app" target="_blank" rel="noopener noreferrer"
+          <a href="/wiki" target="_blank" rel="noopener noreferrer"
             style={{ ...sharedStyles.buttonPrimary, display: 'inline-block', marginLeft: spacing.sm }}>
             Hilfe & Dokumentation
           </a>

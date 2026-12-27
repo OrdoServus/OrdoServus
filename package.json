@@ -4,6 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev --webpack",
+    "build:wiki": "npm ci --prefix wiki && npm run build --prefix wiki -- --out-dir ../public/wiki",
+    "prebuild": "npm run build:wiki",
     "build": "next build",
     "start": "next start",
     "lint": "eslint"
