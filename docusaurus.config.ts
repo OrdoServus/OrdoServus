@@ -60,7 +60,7 @@ const config: Config = {
           type: 'docSidebar',
           sidebarId: 'tutorialSidebar',
           position: 'left',
-          label: '📖 Dokumentation',
+          label: 'Dokumentation',
         },
         {to: '/downloads', label: 'Downloads', position: 'left'},
         {to: '/kontakt', label: 'Kontakt', position: 'left'},
