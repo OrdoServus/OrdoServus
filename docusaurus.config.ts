@@ -12,7 +12,7 @@ const config: Config = {
     faster: false,
   },
 
-  url: 'https://ordoservus.vercel.app',
+  url: 'https://ordo-servus.vercel.app',
   baseUrl: '/',
   trailingSlash: false,
 
@@ -33,7 +33,7 @@ const config: Config = {
         blog: false,
         docs: {
           sidebarPath: './sidebars.ts',
-          editUrl: 'https://github.com/OrdoServus/OrdoServus/edit/dev/',
+          editUrl: 'https://github.com/OrdoServus/OrdoServus/edit/main/',
           showLastUpdateTime: true,
           showLastUpdateAuthor: true,
         },

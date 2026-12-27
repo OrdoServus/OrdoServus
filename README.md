@@ -1,4 +1,4 @@
-# ⛪ [OrdoServus](https://ordoservus.vercel.app)
+# ⛪ [OrdoServus](https://ordo-servus.vercel.app)
 **Der digitale Begleiter für Liturgie und Pastoral.**
 
 ![License](https://img.shields.io/github/license/ordoservus/OrdoServus)
